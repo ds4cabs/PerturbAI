@@ -1,0 +1,15 @@
+# Core runtime (CPU-only, offline)
+numpy>=1.21
+scipy>=1.7
+scikit-learn>=1.0
+pandas>=1.3
+
+# Optional: Claude-powered reasoning agent (interpretation + hypotheses).
+# Without it, PerturbAI uses a deterministic rule-based fallback.
+# anthropic>=0.40
+
+# Optional: load the real atlas / export to the single-cell ecosystem.
+# The toolkit's core has NO hard dependency on these.
+# anndata>=0.9
+# scanpy>=1.9
+# datasets>=2.0          # Hugging Face: perturbai/wholebrain_crispr_atlas
